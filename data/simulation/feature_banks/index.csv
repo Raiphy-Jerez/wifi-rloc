@@ -1,0 +1,8 @@
+bank,windows,groups,train,val,test
+repeat_paths,1056,32,825,231,0
+perimeter_paths,2304,144,1904,400,0
+transects,4050,54,3150,450,450
+loops,27216,324,22680,2268,2268
+world_prior,720,30,720,0,0
+world_spatial_fit,720,30,720,0,0
+world_route_fit,720,30,720,0,0

@@ -1,0 +1,12 @@
+seed: 42
+frame_rate: 40
+history: 16
+sample_rate: 800
+frames_per_episode: 400
+environments: [open, moderate, clutter]
+trajectories: [hover, line, circle, figure8, smooth, stop_reverse]
+altitude_m: [1.0, 4.0]
+anchor_height_m: [0.6, 1.8]
+path_loss_exponent: [1.8, 2.6]
+independent_loss_probability: [0.01, 0.30]
+timing_std_ns: 18.0

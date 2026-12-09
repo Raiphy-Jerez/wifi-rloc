@@ -1,0 +1,40 @@
+{
+  "train": [
+    "episode_0036",
+    "episode_0033",
+    "episode_0042",
+    "episode_0040",
+    "episode_0056",
+    "episode_0035",
+    "episode_0046",
+    "episode_0043",
+    "episode_0052",
+    "episode_0057",
+    "episode_0039",
+    "episode_0058",
+    "episode_0061",
+    "episode_0044",
+    "episode_0063",
+    "episode_0045",
+    "episode_0053",
+    "episode_0059",
+    "episode_0050",
+    "episode_0054"
+  ],
+  "val": [
+    "episode_0034",
+    "episode_0064",
+    "episode_0062",
+    "episode_0048",
+    "episode_0037",
+    "episode_0041"
+  ],
+  "test": [
+    "episode_0055",
+    "episode_0049",
+    "episode_0060",
+    "episode_0047",
+    "episode_0038",
+    "episode_0051"
+  ]
+}

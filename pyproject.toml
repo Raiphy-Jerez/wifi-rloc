@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "wifi-rloc"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "torch", "matplotlib", "PyYAML", "pyserial>=3.5"]
+[tool.setuptools.packages.find]
+include = ["common*", "simulator*", "training*", "scripts"]
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

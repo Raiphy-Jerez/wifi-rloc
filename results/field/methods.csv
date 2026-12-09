@@ -1,0 +1,163 @@
+method,description
+abc_site,Approximate Bayesian calibration of simulated RF distances to the training site.
+adc,Receiver quantization statistics added to pair comparisons.
+additional_fixes,Field calibration with additional usable reference observations.
+adversarial,Validation-selected ensemble with adversarial domain training.
+adversarial_training,Adversarial domain branch evaluated separately.
+affine_calibration,Affine bias correction fitted on held training groups.
+anchor_center,Constant prediction at the mean of the anchor positions.
+anchor_proximity,A learned near-anchor probability updates the position estimate.
+anchor_ranks,Anchor rank features reduce sensitivity to common receiver gain.
+anchor_subsets,Training randomly drops individual anchors.
+ard,Anisotropic kernels learn a distance between anchor-pair measurements.
+bias_map,Spatial correction fitted on errors from withheld training cells.
+bisectors,Pairwise training-reference rankings constrain the two position axes.
+body_shadow,RF model that integrates over an unknown body-shadow direction.
+boost_pairs,Gradient boosting predicts offsets between a query and support cells.
+calibrated_csi_residual,A CSI residual corrects the calibrated power-versus-range model.
+calibrated_path_loss,Field training measures the relationship between signal strength and range.
+cell_function_prior,A Gaussian process over local coordinates supplies prior probabilities for signed comparisons.
+cell_jackknife,Groups of training cells are removed to estimate spatial sampling bias.
+cepstral,Cepstral signatures describe variation in RF power across frequency.
+channel_decorrelation,Variation in channel state across repeat packets supplies a motion feature.
+coarse_to_fine,Channel-specific RF features refine a coarse position.
+coherent_overlap,Shared subcarriers align complex spectra from successive channels.
+compact_rbf,Field-trained radial basis network with 128 units.
+complex,Complex packet spectra are compared across unknown phase and delay.
+conditional_interpolator,Within-episode RF and position pairs form the interpolation support.
+consensus,Validation-weighted combination of RF estimators.
+continued_comparison,Reference comparison trained for a further 110 updates across all motion states.
+continuous_tracking,A causal motion tracker smooths successive fingerprint estimates.
+correlated_fix_filter,Kalman filtering with correlated position and RF motion errors.
+coverage_100pct_repeat_1,"Nested cell subsample at 100% training coverage, repeat 1."
+coverage_25pct_repeat_1,"Nested cell subsample at 25% training coverage, repeat 1."
+coverage_25pct_repeat_2,"Nested cell subsample at 25% training coverage, repeat 2."
+coverage_25pct_repeat_3,"Nested cell subsample at 25% training coverage, repeat 3."
+coverage_25pct_repeat_4,"Nested cell subsample at 25% training coverage, repeat 4."
+coverage_50pct_repeat_1,"Nested cell subsample at 50% training coverage, repeat 1."
+coverage_50pct_repeat_2,"Nested cell subsample at 50% training coverage, repeat 2."
+coverage_50pct_repeat_3,"Nested cell subsample at 50% training coverage, repeat 3."
+coverage_50pct_repeat_4,"Nested cell subsample at 50% training coverage, repeat 4."
+coverage_75pct_repeat_1,"Nested cell subsample at 75% training coverage, repeat 1."
+coverage_75pct_repeat_2,"Nested cell subsample at 75% training coverage, repeat 2."
+coverage_75pct_repeat_3,"Nested cell subsample at 75% training coverage, repeat 3."
+coverage_75pct_repeat_4,"Nested cell subsample at 75% training coverage, repeat 4."
+crossanchor,Residual regression uses simultaneous observations across anchors.
+cycle_order,A coordinate potential constrains pairwise ordering to be consistent across cycles.
+dense_epochs,Training compares interpolation densities while balancing effective label weight.
+diffusion,RF diffusion map with time-adjacency edges restricted to training samples.
+direction,The position likelihood integrates over an unknown direction of travel.
+distribution_comparison,Sliced Wasserstein distance between packet distributions weights training references.
+edges,A supervised model estimates distance to the anchor boundary.
+elliptical_update,A direction-dependent correction adjusts the joint RF and position likelihood.
+epoch_alignment,Tests sensitivity to alignment between the RF window and reference fix.
+extended_simulation,Two-seed packet encoder with an expanded simulated corpus and training-fold RF calibration.
+extra_comparator,Three additional field observations augment the reference comparisons.
+fading,Short-term fading statistics correct the regional estimator.
+field_only,Earlier neural model fitted from a random initialization on measured field data.
+flow_track,Tracking combines ordinal position estimates with RF-derived velocity.
+forest,A forest defines the similarity between observed packet summaries.
+fourier_position,Fourier features of conditional position are inverted to estimate X and Y.
+generative,Variational model for one second of channel-tagged RF observations.
+geometric_loss,Cell-balanced training directly minimizes horizontal position error.
+geometry_metric,Distance metric learned across spatial groups within training.
+gp_inverse,Position is inferred from a Gaussian process over multivariate RF measurements.
+handling_transport,Estimates the difference between static and walking RF signatures at comparable positions.
+heading_only,Standalone latent-heading estimate from RF signal patterns.
+interpolated_fingerprint,Site fingerprint with extra windows labelled between eligible training fixes.
+landmark_ranges,Estimated distances to local landmarks constrain X and Y.
+large_simulation,Many-site simulation experiment with 270 training sites.
+latent_interpolation,Interpolates RF representations along short training-only trajectory segments.
+learned_dynamics,Causal dynamics learned from consecutive training positions and RF observations.
+local_gat,Graph attention over a retrieved set of measured reference windows.
+local_reconstruction,Fits a local combination of reference fingerprints from distinct training cells.
+local_velocity,RF differences over a channel sweep estimate local velocity.
+location_likelihood,A learned likelihood ratio scores joint RF and candidate position pairs.
+los,Channel-dependent mixture over ranges with learned reliability.
+ltf,Tests relative features of the two training fields within each packet.
+many_site_pretraining,Site-conditioned network initialized from many simulated layouts.
+many_site_scratch,Site-conditioned network initialized at random.
+masked_pretraining,Three-seed ensemble initialized by predicting masked RF observations.
+masked_scratch,Matched three-seed ensemble without masked pretraining.
+missed_beacon,Power-conditioned likelihood of missed transmissions refines a reference-comparison estimate.
+mixture_density,Mixture model of position conditional on RF.
+motion,Motion-related information integrated into RF localization.
+multiscale,Fingerprint formed from several lengths of trailing RF history.
+odometry,Relative RF displacement estimated from a sequence of observations.
+offset_intervals,Comparison model with intervals on pairwise offsets.
+ord_balance,Combines ordinal and cell-balanced position estimates.
+ord_spectra,Cross-channel spectral features in the ordinal reference comparisons.
+ordinal_decision,The comparison model is trained through coordinate inversion.
+ordinal_joint,The packet encoder and the comparison head are trained together.
+ordinal_sim,The comparison head receives synthetic supervision on ordering and displacement.
+outside,Adds simulated training paths beyond the anchor perimeter.
+overlap_flow,Common physical subcarriers on successive hops supply RF motion features.
+packet_conv,Convolutions over complex packet spectra with synthetic supervision.
+packet_metric,Supervised packet embedding and site fingerprint.
+packet_pretrained,Two field-fitted packet encoders initialized with synthetic pretraining.
+packet_pretrained_seed_31,"Single-seed component of packet_pretrained, seed 31."
+packet_pretrained_seed_73,"Single-seed component of packet_pretrained, seed 73."
+packet_scratch,Matched two-encoder ensemble initialized randomly.
+packet_scratch_seed_31,"Single-seed component of packet_scratch, seed 31."
+packet_scratch_seed_73,"Single-seed component of packet_scratch, seed 73."
+pair_comparison,Two ordinal models compare each query to measured references and blend with regional calibration.
+path_signature,Ordered features of repeated or adjacent RF hops.
+phase_and_power,Combines phase-derived and received-power evidence.
+polar_rep,Represents local position as bearing and distance from a reference anchor.
+position_denoising,RF-conditioned correction trained on simulated and withheld training errors.
+position_density,A normalizing flow estimates position density conditional on RF.
+position_map,A learned probability map over candidate local coordinates.
+purged,Longer causal RF histories with fold-specific exclusion guards.
+radial_reference,Estimates position using comparisons against reference distances to anchors.
+radio_codebook,Per-anchor dictionaries describe the likelihood of observed CSI patterns.
+radio_quality,Packet delivery and relative noise levels weight RF observations.
+range_differences,Estimates pairwise differences in anchor range from RF.
+rangecdf,Estimates cumulative probabilities of range to each anchor.
+ratio_quality,Learns the weight of position likelihood evidence on withheld training groups.
+ray_attenuation,Estimates shared attenuation along local anchor-to-receiver paths.
+regional_calibration,Field-calibrated range and regional features refine the packet ensemble.
+relative_heading,RF matching integrates over relative orientation.
+repeatable_spectra,Uses spectral components that repeat at measured training positions.
+resample,Resamples packets within a causal window to assess estimate stability.
+revisit_augmentation,Training uses channel-aligned RF collected on repeat visits.
+rf_fingerprint,One-second kernel fingerprint of received power and CSI.
+ridge_ordinals,Smooth antisymmetric comparison model using random features.
+rover_offset,Tests a position residual related to inferred direction of travel.
+rssi_fingerprint,Short-history fingerprint using received powers.
+scene_symmetry,Uses local spatial symmetries during field adaptation.
+sector_weighting,Increases training weight on spatial sectors with high error.
+seed_stability,Pools predictions from multiple model initializations.
+short_csi_fingerprint,Short-history fingerprint combining channel state and signal strength.
+short_ordinal,Compares shorter trailing RF windows for reference comparisons.
+signal_history,Uses received-power statistics over several consecutive RF frames.
+signal_surface,Fits a spatial surface to received-power observations.
+simulated_path_loss,Range model with the path-loss exponent fixed from simulation.
+simulation_finetuned,Earlier simulator-trained neural model adapted to field measurements.
+simulation_only,Earlier neural model trained exclusively on simulated measurements.
+sliced,Inverts pair comparisons projected onto multiple directions.
+small_simulation,Many-site simulation experiment with 45 training sites.
+spd,Per-anchor covariance of complex subcarrier observations.
+spectral,One-second fingerprint over the occupied spectrum.
+spectral_dependence,Uses the joint distribution of spectral features within a link.
+spectral_fingerprint,Multi-channel CSI fingerprint based on RF spectral structure.
+spectral_fusion,Combines a multi-channel spectral fingerprint with a field estimate.
+spectral_image,Reconstructs missing elements of a channel-by-carrier feature array.
+spectral_surface,Fits a field surface using channel-state observations.
+success_tail,Training balances first-meter success against median and tail distance.
+support_reliability,Weights reference reliability using estimates from withheld training regions.
+swa_ordinal,Stochastic weight averaging and probabilistic intervals for reference comparisons.
+sweep_displacement,Joint position likelihood from two channel sweeps and their difference.
+tabicl,Frozen tabular regression model evaluated on RF descriptors.
+tangent,Short RF segments and local trajectory tangent estimates.
+topology,Hidden Markov model over reference transitions with an off-route state.
+trajectory_filter,Causal position filter on the spatially held fixes.
+trajectory_retrieval,Matches trailing RF sequences to measured reference trajectories.
+transport_calibration,Local site calibration using counterfactual RF perturbations.
+triangle_coordinates,Barycentric coordinate estimates relative to training triangles.
+two_ray,Two-ray propagation features fitted to the measured power spectrum.
+unlabelled_baseline,Baseline for the extra unlabelled-signal experiment.
+unlabelled_extra,Adds coherent unlabelled RF preceding the temporal holdout.
+unlabelled_original,Uses the originally available RF frames for unlabelled training.
+unlabelled_shuffled,Time and channel shuffling control for the additional RF.
+vector_grad,Synthetic displacements supervise the local sensitivity of RF to motion.
+virtual_reflectors,Models reflected paths in the local layout from channel-dependent power.

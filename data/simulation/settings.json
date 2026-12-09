@@ -1,0 +1,141 @@
+{
+  "suites": {
+    "stage_1": {
+      "first_seed": 10000,
+      "episodes": 32,
+      "frames": 400,
+      "difficulty": "clean",
+      "split_seed": 410
+    },
+    "stage_2": {
+      "first_seed": 20000,
+      "episodes": 32,
+      "frames": 400,
+      "difficulty": "ground",
+      "split_seed": 411
+    },
+    "stage_3": {
+      "first_seed": 30000,
+      "episodes": 96,
+      "frames": 400,
+      "difficulty": "moderate",
+      "split_seed": 412
+    },
+    "stage_4": {
+      "first_seed": 40000,
+      "episodes": 384,
+      "frames": 400,
+      "difficulty": "full",
+      "split_seed": 413
+    },
+    "historical_33": {
+      "first_seed": 1000,
+      "episodes": 72,
+      "frames": 160,
+      "difficulty": "legacy"
+    },
+    "historical_24": {
+      "first_seed": 1000,
+      "episodes": 72,
+      "frames": 160,
+      "difficulty": "legacy"
+    },
+    "short_run": {
+      "first_seed": 44,
+      "episodes": 6,
+      "frames": 48,
+      "difficulty": "full"
+    }
+  },
+  "modern": {
+    "frame_rate": 40,
+    "sample_rate": 800,
+    "history": 16,
+    "altitude_m": [
+      1.0,
+      4.0
+    ],
+    "anchor_height_m": [
+      0.6,
+      1.8
+    ],
+    "path_loss_exponent": [
+      1.8,
+      2.6
+    ],
+    "independent_loss_probability": [
+      0.01,
+      0.3
+    ],
+    "timing_std_ns": 18.0
+  },
+  "history_frames": 16,
+  "channels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "frame_period_us": 25000,
+  "decision_phase_us": 20000,
+  "active_slot_offsets_us": [
+    3000,
+    6000,
+    9000,
+    12000
+  ],
+  "anchor_base_xy_m": [
+    [
+      0,
+      0
+    ],
+    [
+      20,
+      0
+    ],
+    [
+      20,
+      20
+    ],
+    [
+      0,
+      20
+    ]
+  ],
+  "environments": [
+    "clutter",
+    "moderate",
+    "open"
+  ],
+  "trajectories": [
+    "circle",
+    "figure8",
+    "hover",
+    "line",
+    "smooth",
+    "stop_reverse"
+  ],
+  "historical_defaults": {
+    "frame_rate": 40,
+    "history": 16,
+    "altitude_m": [
+      1.0,
+      4.0
+    ],
+    "reflectors": [
+      0,
+      12
+    ],
+    "loss_probability": [
+      0.01,
+      0.3
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+capture_id,rf_observations,synchronized_rf,analysis_frames,frames_with_rf,frames_with_four,gnss_solutions,gnss_callbacks
+1,13912,13866,4193,4017,2807,110,215
+2,2816,2767,770,765,535,25,46
+3,7789,7746,2096,2095,1599,58,112
+4,2883,2831,758,757,600,25,46
+5,3431,3376,911,910,706,29,52
+6,34564,34475,9237,9228,7310,237,468
