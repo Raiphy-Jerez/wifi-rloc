@@ -4,6 +4,8 @@ Can four Wi-Fi transmitters locate a moving receiver that never sends a ranging 
 
 Four GNSS pulse-per-second clocks align independent beacon broadcasts. Each 25 ms frame uses one channel and four anchor slots. Hopping through channels 1–11 gives a 275 ms sweep. A hand-carried receiver with an external dipole recorded channel state information (CSI) and packet metadata. An RTK receiver supplied reference fixes. The field estimator uses the passive Wi-Fi observations and the surveyed anchor layout. The field receiver had no IMU or barometer. The firmware in this release is for the standalone radio hardware. Historical simulation arrays retain sensor measurements for replay.
 
+Read the full paper, [Outdoor Wi-Fi Localization Using Four Ground Anchors and a Passive Receiver (PDF)](docs/CPS_Final_Report.pdf).
+
 ## Measured horizontal error
 
 | Evaluation | Scored fixes | Median | P95 | P99 | Maximum |
